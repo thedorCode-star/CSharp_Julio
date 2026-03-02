@@ -26,3 +26,4 @@
 /Users/macbookpro/Documents/Youtube-course/CSharp_Julio/GameStore.API/obj/Debug/net10.0/GameStore.API.pdb
 /Users/macbookpro/Documents/Youtube-course/CSharp_Julio/GameStore.API/obj/Debug/net10.0/GameStore.API.genruntimeconfig.cache
 /Users/macbookpro/Documents/Youtube-course/CSharp_Julio/GameStore.API/obj/Debug/net10.0/ref/GameStore.API.dll
+/Users/macbookpro/Documents/Youtube-course/CSharp_Julio/GameStore.API/obj/Debug/net10.0/GameStore.API.sourcelink.json

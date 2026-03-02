@@ -6,3 +6,5 @@ var app = builder.Build();
 
 app.MapGameEndpoints();
 app.Run();
+
+public partial class Program { }
